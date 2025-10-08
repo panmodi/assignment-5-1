@@ -92,5 +92,5 @@ You can see from above data that if driver goes to 'CoffeeHouse' atleast once an
 * 10PM is ~0.5 which is the least acceptance
 
 Further distribution with 'time' with 'expiration' is also added in the notebook
-* Time of the day has definitely has impact with acceptance for 'CoffeeHouse' coupon. Similar analysis can be done with other types of coupons too
+* Time of the day definitely has impact with acceptance for 'CoffeeHouse' coupon. Similar analysis can be done with other types of coupons too
  
